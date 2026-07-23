@@ -14,8 +14,7 @@ module.exports = {
         blanco:  '#FFFFFF',
       },
       fontFamily: {
-        // Cambiar 'Archivo' por 'Regesto Grotesk' si cargás la fuente original
-        sans: ['Archivo', 'sans-serif'],
+        sans: ['Regesto Grotesk', 'sans-serif'],
         mono: ['Geist Mono', 'monospace'],
       },
     },
