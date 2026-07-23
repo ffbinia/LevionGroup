@@ -11,7 +11,7 @@
      2. Add New Service (Gmail, Outlook, etc.)  -> copiar el SERVICE ID
      3. Email Templates -> crear un template     -> copiar el TEMPLATE ID
         En el template usá estas variables: {{nombre}} {{email}} {{telefono}} {{mensaje}}
-     4. Account -> General -> copiar la PUBLIC KEY
+     4. Account -> General -> copiar la PUBLIC KEY 
      5. Pegar los 3 valores acá abajo.
    Mientras estén en blanco, el formulario muestra un aviso y
    NO intenta enviar (así no da error en producción).
