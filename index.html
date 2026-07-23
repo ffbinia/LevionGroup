@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Marca que el JS está activo: habilita las animaciones sin ocultar contenido si el JS falla -->
+    <script>document.documentElement.className += ' js';</script>
+    <title>Levion Group | Logística pensada para crecer</title>
+    <meta name="description" content="Levion Group — Partner logístico en Córdoba, Argentina. Storage, fulfillment y operaciones para que tu empresa simplifique, organice y escale su logística.">
+
+    <!-- Favicon (isotipo) -->
+    <link rel="icon" type="image/png" href="isotipo.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Levion Group | Logística pensada para crecer">
+    <meta property="og:description" content="Storage, fulfillment y operaciones logísticas en Córdoba, Argentina.">
+    <meta property="og:image" content="logo-color.png">
+    <meta property="og:type" content="website">
+
+    <!-- Fuentes: Archivo (reemplazo libre de Regesto Grotesk) + Geist Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind pre-compilado (sin dependencias externas ni build al desplegar) -->
+    <link rel="stylesheet" href="tailwind.css">
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-blanco text-ceniza font-sans antialiased">
+
+    <!-- ===================== HEADER / NAV ===================== -->
+    <header class="bg-ceniza text-blanco px-4 sm:px-6 py-4 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#inicio" class="flex items-center" aria-label="Levion Group - Inicio">
+                <img src="logo-blanco.png" alt="Levion Group" class="h-8 md:h-9 w-auto">
+            </a>
+
+            <!-- Nav desktop -->
+            <nav class="hidden md:flex gap-6 text-sm font-mono uppercase tracking-wide">
+                <a href="#inicio" class="hover:text-naranja transition">Inicio</a>
+                <a href="#quienes-somos" class="hover:text-naranja transition">Quiénes somos</a>
+                <a href="#servicios" class="hover:text-naranja transition">Servicios</a>
+                <a href="#diferenciales" class="hover:text-naranja transition">Diferenciales</a>
+                <a href="#contacto" class="hover:text-naranja transition">Contacto</a>
+            </nav>
+
+            <!-- Botón menú mobile -->
+            <button id="menu-btn" class="md:hidden flex flex-col gap-1.5 p-2" aria-label="Abrir menú" aria-expanded="false">
+                <span class="block w-6 h-0.5 bg-blanco transition"></span>
+                <span class="block w-6 h-0.5 bg-blanco transition"></span>
+                <span class="block w-6 h-0.5 bg-blanco transition"></span>
+            </button>
+        </div>
+
+        <!-- Nav mobile (desplegable) -->
+        <nav id="mobile-nav" class="md:hidden mt-4 pb-2 flex flex-col gap-4 text-sm font-mono uppercase tracking-wide">
+            <a href="#inicio" class="block py-1 hover:text-naranja transition">Inicio</a>
+            <a href="#quienes-somos" class="block py-1 hover:text-naranja transition">Quiénes somos</a>
+            <a href="#servicios" class="block py-1 hover:text-naranja transition">Servicios</a>
+            <a href="#diferenciales" class="block py-1 hover:text-naranja transition">Diferenciales</a>
+            <a href="#contacto" class="block py-1 hover:text-naranja transition">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="inicio" class="bg-hero text-blanco min-h-[85vh] flex flex-col justify-center px-6 py-24">
+        <div class="max-w-6xl mx-auto w-full">
+            <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold leading-[0.95] mb-6 tracking-tight">
+                Logística pensada <br class="hidden sm:block"><span class="text-naranja">para crecer.</span>
+            </h1>
+            <p class="font-mono text-base sm:text-lg md:text-xl mb-10 uppercase tracking-widest">
+                Storage <span class="text-naranja mx-1">■</span> Fulfillment <span class="text-naranja mx-1">■</span> Operaciones
+            </p>
+            <a href="#contacto" class="inline-block bg-naranja text-blanco font-bold py-3 px-8 text-base sm:text-lg hover:bg-[#c02300] transition">
+                ↗ CONTÁCTANOS
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== QUIÉNES SOMOS ===================== -->
+    <section id="quienes-somos" class="bg-quienes-somos text-blanco py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center reveal">
+            <h2 class="text-4xl md:text-5xl font-extrabold mb-10 tracking-tight">¿Quiénes somos?</h2>
+            <p class="text-lg md:text-xl mb-6 leading-relaxed">
+                Somos el partner logístico que acompaña empresas e importadores a <strong class="font-bold">simplificar, organizar y escalar</strong> su operación mediante soluciones flexibles de <strong class="font-bold">almacenamiento, preparación de pedidos y gestión operativa.</strong>
+            </p>
+            <p class="text-lg md:text-xl leading-relaxed">
+                Nuestro enfoque combina <strong class="font-bold">procesos claros, flexibilidad operativa y atención personalizada</strong> para convertir la logística en una <strong class="font-bold">herramienta de crecimiento</strong> y no en un problema operativo.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================== SERVICIOS ===================== -->
+    <section id="servicios" class="py-24 px-6 bg-blanco">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-5xl md:text-6xl font-extrabold text-naranja mb-6 tracking-tight">Nuestros servicios.</h2>
+            <p class="text-lg md:text-xl mb-12 font-mono max-w-3xl leading-relaxed">
+                ¿Tu operación está creciendo más rápido que tu estructura?<br>Contamos con soluciones integrales para cada etapa de tu operación logística.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <article class="bg-naranja text-blanco p-8 rounded-2xl shadow-lg flex flex-col reveal">
+                    <h3 class="text-3xl font-bold mb-4">Storage.</h3>
+                    <p class="mb-6 font-mono text-sm leading-relaxed flex-grow">Brindamos un servicio de almacenamiento seguro y organizado para tu mercadería. Contamos con instalaciones monitoreadas por cámaras, seguridad las 24 horas y cobertura de seguro, garantizando la protección de tus productos mientras gestionamos su recepción, almacenamiento y control de stock.</p>
+                    <a href="#contacto" class="inline-block bg-ceniza text-blanco px-4 py-2 font-bold text-sm w-max hover:bg-black transition">↗ CONTÁCTANOS</a>
+                </article>
+                <!-- Card 2 -->
+                <article class="bg-naranja text-blanco p-8 rounded-2xl shadow-lg flex flex-col reveal">
+                    <h3 class="text-3xl font-bold mb-4">Fulfillment.</h3>
+                    <p class="mb-6 font-mono text-sm leading-relaxed flex-grow">Gestionamos el proceso completo de preparación de pedidos: picking, packing y etiquetado. Garantizamos precisión, eficiencia y control en cada operación, dejando cada pedido listo para su distribución o recolección.</p>
+                    <a href="#contacto" class="inline-block bg-ceniza text-blanco px-4 py-2 font-bold text-sm w-max hover:bg-black transition">↗ CONTÁCTANOS</a>
+                </article>
+                <!-- Card 3 -->
+                <article class="bg-naranja text-blanco p-8 rounded-2xl shadow-lg flex flex-col reveal">
+                    <h3 class="text-3xl font-bold mb-4">Entregas locales.</h3>
+                    <p class="mb-6 font-mono text-sm leading-relaxed flex-grow">Coordinamos y realizamos las entregas de tus pedidos dentro de Córdoba Capital y zonas cercanas. Contamos con conductores propios para brindar un servicio ágil y confiable. Para envíos de mayor volumen o alcance, trabajamos con empresas de transporte seleccionadas, garantizando una distribución eficiente y segura.</p>
+                    <a href="#contacto" class="inline-block bg-ceniza text-blanco px-4 py-2 font-bold text-sm w-max hover:bg-black transition">↗ CONTÁCTANOS</a>
+                </article>
+                <!-- Card 4 -->
+                <article class="bg-naranja text-blanco p-8 rounded-2xl shadow-lg flex flex-col reveal">
+                    <h3 class="text-3xl font-bold mb-4">Soporte personalizado.</h3>
+                    <p class="mb-6 font-mono text-sm leading-relaxed flex-grow">Brindamos atención personalizada para acompañarte en cada etapa de tu operación. Analizamos las necesidades de tu negocio y desarrollamos soluciones logísticas adaptadas a cada cliente.</p>
+                    <a href="#contacto" class="inline-block bg-ceniza text-blanco px-4 py-2 font-bold text-sm w-max hover:bg-black transition">↗ CONTÁCTANOS</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== DIFERENCIALES ===================== -->
+    <section id="diferenciales" class="py-24 px-6 bg-gris">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-blanco mb-12 tracking-tight">Diferenciales de operar con nosotros</h2>
+            <div class="flex flex-wrap justify-center items-center gap-4 font-mono text-xs sm:text-sm uppercase text-naranja">
+                <span class="border-2 border-naranja rounded-full px-6 py-3 bg-gris">→ Partner estratégico y no solo depósito</span>
+                <span class="border-2 border-naranja rounded-full px-6 py-3 bg-gris">→ Comunicación clara y rápida</span>
+                <span class="border-2 border-naranja rounded-full px-6 py-3 bg-gris">Atención personalizada</span>
+                <span class="border-2 border-naranja rounded-full px-6 py-3 bg-gris">Operación flexible</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 border-2 border-naranja rounded-full text-xl">+</span>
+                <span class="border-2 border-naranja rounded-full px-6 py-3 bg-gris">Procesos modernos y organizados</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CÓMO TRABAJAMOS ===================== -->
+    <section id="como-trabajamos" class="bg-mapa text-blanco py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-16 tracking-tight">
+                Cómo <span class="text-naranja">trabajamos.</span>
+            </h2>
+
+            <!-- Línea de tiempo: desktop horizontal / mobile vertical -->
+            <div class="timeline md:grid md:grid-cols-5 md:gap-4 md:items-start flex flex-col gap-8 mb-16">
+                <div class="timeline__line hidden md:block"></div>
+                <!-- Paso 1 -->
+                <div class="relative flex items-center gap-4 md:flex-col md:text-center md:gap-4 z-10">
+                    <span class="timeline__num">01</span>
+                    <p class="font-bold text-base leading-tight">Diagnóstico operativo</p>
+                </div>
+                <!-- Paso 2 -->
+                <div class="relative flex items-center gap-4 md:flex-col md:text-center md:gap-4 z-10">
+                    <span class="timeline__num">02</span>
+                    <p class="font-bold text-base leading-tight">Propuesta personalizada</p>
+                </div>
+                <!-- Paso 3 -->
+                <div class="relative flex items-center gap-4 md:flex-col md:text-center md:gap-4 z-10">
+                    <span class="timeline__num">03</span>
+                    <p class="font-bold text-base leading-tight">Activación</p>
+                </div>
+                <!-- Paso 4 -->
+                <div class="relative flex items-center gap-4 md:flex-col md:text-center md:gap-4 z-10">
+                    <span class="timeline__num">04</span>
+                    <p class="font-bold text-base leading-tight">Ingreso de mercadería</p>
+                </div>
+                <!-- Paso 5 -->
+                <div class="relative flex items-center gap-4 md:flex-col md:text-center md:gap-4 z-10">
+                    <span class="timeline__num">05</span>
+                    <p class="font-bold text-base leading-tight">Operación y seguimiento</p>
+                </div>
+            </div>
+
+            <a href="#contacto" class="inline-block bg-naranja text-blanco font-bold py-3 px-8 text-base sm:text-lg hover:bg-[#c02300] transition">
+                ↗ CONTACTARME CON UN ASESOR
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACTO (EmailJS) ===================== -->
+    <section id="contacto" class="py-24 px-6 bg-blanco">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-5xl md:text-6xl font-extrabold text-naranja mb-10 tracking-tight">Contáctanos</h2>
+            <div class="bg-gris p-6 sm:p-10 rounded-2xl">
+                <form id="contact-form" class="flex flex-col gap-6 font-mono text-sm">
+
+                    <div class="flex flex-col">
+                        <label for="nombre" class="uppercase mb-2 font-bold">Nombre y Apellido</label>
+                        <input id="nombre" type="text" name="nombre" required autocomplete="name" class="border-b-2 border-ceniza border-dotted bg-transparent p-2 outline-none focus:border-naranja transition">
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label for="email" class="uppercase mb-2 font-bold">Mail</label>
+                        <input id="email" type="email" name="email" required autocomplete="email" class="border-b-2 border-ceniza border-dotted bg-transparent p-2 outline-none focus:border-naranja transition">
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label for="telefono" class="uppercase mb-2 font-bold">Teléfono</label>
+                        <input id="telefono" type="tel" name="telefono" required autocomplete="tel" class="border-b-2 border-ceniza border-dotted bg-transparent p-2 outline-none focus:border-naranja transition">
+                    </div>
+
+                    <div class="flex flex-col">
+                        <label for="mensaje" class="uppercase mb-2 font-bold">Información de tu negocio</label>
+                        <textarea id="mensaje" name="mensaje" rows="3" required class="border-b-2 border-ceniza border-dotted bg-transparent p-2 outline-none focus:border-naranja transition resize-none"></textarea>
+                    </div>
+
+                    <p id="form-status" role="status" aria-live="polite"></p>
+
+                    <button id="submit-btn" type="submit" class="bg-naranja text-blanco font-bold py-3 px-8 w-max mt-2 hover:bg-[#c02300] transition disabled:opacity-60 disabled:cursor-not-allowed">
+                        ↗ ENVIAR CONSULTA
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="bg-gris py-14 px-6 text-center font-mono text-sm">
+        <img src="logo-color.png" alt="Levion Group - Logística inteligente" class="h-14 w-auto mx-auto mb-8">
+        <p class="mb-2 text-ceniza">+54 9 3519 15-7243</p>
+        <p class="mb-2 text-ceniza uppercase">Córdoba, Argentina.</p>
+        <a href="mailto:comercial@leviongroup.com" class="mb-8 inline-block text-ceniza uppercase hover:text-naranja transition">comercial@leviongroup.com</a>
+
+        <!-- Redes sociales -->
+        <div class="flex justify-center gap-6 mt-8">
+            <!-- 👉 Reemplazá el href="#" de LinkedIn y Facebook por los links reales de Levion -->
+            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn" class="text-ceniza hover:text-naranja transition">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-.95 1.83-1.95 3.77-1.95C21.4 8.69 22 11 22 14.02V21h-4v-6.2c0-1.48-.03-3.38-2.06-3.38-2.06 0-2.38 1.6-2.38 3.27V21h-4V9z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/leviongroup/" target="_blank" rel="noopener" aria-label="Instagram" class="text-ceniza hover:text-naranja transition">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.12 1.38C1.36 2.67.95 3.34.64 4.13.34 4.9.14 5.77.08 7.05.02 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.12.66.66 1.33 1.07 2.12 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.12-1.38.66-.66 1.07-1.33 1.38-2.12.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.12-.66-.66-1.33-1.07-2.12-1.38-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+            </a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Facebook" class="text-ceniza hover:text-naranja transition">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+            </a>
+        </div>
+
+        <p class="mt-10 text-ceniza/70 text-xs">© <span id="year"></span> Levion Group. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/5493519157243?text=Hola%20Levion%2C%20quiero%20hacer%20una%20consulta"
+       class="whatsapp-float" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 4C9.4 4 4 9.4 4 16.04c0 2.12.56 4.19 1.6 6.02L4 28l6.1-1.6a12 12 0 0 0 5.94 1.55h.01c6.64 0 12.04-5.4 12.04-12.04C28.09 9.4 22.68 4 16.04 4zm0 21.9h-.01a10 10 0 0 1-5.1-1.4l-.36-.22-3.62.95.97-3.53-.24-.36a9.98 9.98 0 0 1-1.53-5.3c0-5.52 4.5-10 10.02-10 2.68 0 5.2 1.05 7.1 2.94a9.95 9.95 0 0 1 2.94 7.07c0 5.52-4.5 10-10.02 10zm5.5-7.49c-.3-.15-1.78-.88-2.06-.98-.28-.1-.48-.15-.68.15-.2.3-.78.98-.96 1.18-.18.2-.35.22-.65.08-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.79-1.67-2.09-.18-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.03-1.05 2.51s1.08 2.91 1.23 3.11c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.64.72.23 1.37.2 1.89.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.07-.13-.27-.2-.57-.35z"/></svg>
+    </a>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <!-- Script propio -->
+    <script src="script.js"></script>
+</body>
+</html>
