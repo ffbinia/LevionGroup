@@ -14,11 +14,12 @@
      4. Account -> General -> copiar la PUBLIC KEY 
      5. Pegar los 3 valores acá abajo.
    Mientras estén en blanco, el formulario muestra un aviso y
-   NO intenta enviar (así no da error en producción).
+   NO intenta enviar (así no da error en producción).git status
 --------------------------------------------------------- */
-const EMAILJS_PUBLIC_KEY  = "_hdRt6GtVz9dabU_x";   // ej: "aBcD1234efGh..."
-const EMAILJS_SERVICE_ID  = "service_j0fimm9";   // ej: "service_xxxxxxx"
-const EMAILJS_TEMPLATE_ID = "template_osbetg9";  // ej: "template_xxxxxxx"
+const EMAILJS_PUBLIC_KEY      = "_hdRt6GtVz9dabU_x";   // ej: "aBcD1234efGh..."
+const EMAILJS_SERVICE_ID      = "service_j0fimm9";   // ej: "service_xxxxxxx"
+const EMAILJS_TEMPLATE_ID     = "template_osbetg9";  // comercial@leviongroup.com
+const EMAILJS_TEMPLATE_ID_2   = "template_74762bs";  // operaciones@leviongroup.com
 
 /* =========================================================
    2) MENÚ MOBILE
@@ -111,7 +112,11 @@ const EMAILJS_TEMPLATE_ID = "template_osbetg9";  // ej: "template_xxxxxxx"
         submitBtn.disabled = true;
         setStatus("loading", "Enviando consulta…");
 
-        emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, form)
+        // Envía a ambos templates (comercial y operaciones) simultáneamente
+        Promise.all([
+            emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, form),
+            emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID_2, form)
+        ])
             .then(function () {
                 setStatus("ok", "¡Listo! Recibimos tu consulta. Te contactamos a la brevedad.");
                 form.reset();
