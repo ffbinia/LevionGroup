@@ -14,7 +14,11 @@ module.exports = {
         blanco:  '#FFFFFF',
       },
       fontFamily: {
-        sans: ['Regesto Grotesk', 'sans-serif'],
+        // Los .woff2 de Regesto que nos pasaron son subsets sin acentos ni ñ.
+        // Archivo va de respaldo: el navegador la usa solo para los caracteres
+        // que a Regesto le faltan (á é í ó ú ñ ü ¿ ¡) y son casi iguales.
+        // Cuando lleguen los archivos completos de Regesto, se puede sacar.
+        sans: ['Regesto Grotesk', 'Archivo', 'sans-serif'],
         mono: ['Geist Mono', 'monospace'],
       },
     },
