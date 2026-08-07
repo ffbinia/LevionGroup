@@ -5,21 +5,18 @@
 
 /* ---------------------------------------------------------
    TIPOGRAFÍA
-   La tipografía principal de marca es "Regesto Grotesk" y la
-   secundaria "Geist Mono" (ver tipografía.png).
+   Principal: "Regesto Grotesk" (archivos de marca en /fonts).
+   Secundaria: "Geist Mono", desde Google Fonts (<link> en el HTML).
 
-   • Geist Mono es libre y se carga desde Google Fonts (<link> en el HTML).
-   • Regesto Grotesk NO es una fuente libre y no vino con el proyecto,
-     así que como reemplazo abierto y muy similar usamos "Archivo"
-     (también desde Google Fonts).
+   Los .woff2 de acá son la versión COMPLETA que mandó diseño: incluyen
+   acentos, ñ y los signos ¿ ¡. (Los primeros que llegaron eran subsets de
+   6 KB sin esos caracteres, por eso se veían con otra tipografía.)
 
-   👉 Si conseguís los archivos de Regesto Grotesk (.woff2):
-      1. Copialos dentro de la carpeta /fonts
-      2. Descomentá el bloque @font-face de abajo
-      3. En index.html, cambiá  fontFamily.sans  de 'Archivo' a 'Regesto Grotesk'
-   Y listo, sin tocar nada más.
+   Se cargan solo los 3 pesos que usa la página:
+     400 Regular  -> párrafos
+     700 Bold     -> subtítulos, botones, negritas (font-bold)
+     900 Black    -> títulos grandes (font-extrabold, declarado 800-900)
 --------------------------------------------------------- */
-
 
 @font-face {
     font-family: 'Regesto Grotesk';
@@ -33,13 +30,9 @@
     font-weight: 700;
     font-display: swap;
 }
-/* Black: el .ttf que mandó diseño, este SÍ trae acentos, ñ y ¿ ¡ completos.
-   Lo usan los títulos grandes (font-extrabold = 800).
-   Falta que manden Regular y Bold en la misma calidad; mientras tanto esos
-   dos pesos siguen usando los subsets viejos + Archivo para los acentos. */
 @font-face {
     font-family: 'Regesto Grotesk';
-    src: url('./fonts/RegestoGrotesk-Black.ttf') format('truetype');
+    src: url('./fonts/RegestoGrotesk-Black.woff2') format('woff2');
     font-weight: 800 900;
     font-display: swap;
 }
