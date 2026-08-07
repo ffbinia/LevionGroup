@@ -33,6 +33,16 @@
     font-weight: 700;
     font-display: swap;
 }
+/* Black: el .ttf que mandó diseño, este SÍ trae acentos, ñ y ¿ ¡ completos.
+   Lo usan los títulos grandes (font-extrabold = 800).
+   Falta que manden Regular y Bold en la misma calidad; mientras tanto esos
+   dos pesos siguen usando los subsets viejos + Archivo para los acentos. */
+@font-face {
+    font-family: 'Regesto Grotesk';
+    src: url('./fonts/RegestoGrotesk-Black.ttf') format('truetype');
+    font-weight: 800 900;
+    font-display: swap;
+}
 
 
 /* ---------------------------------------------------------
@@ -58,31 +68,16 @@
     background-position: center;
 }
 
-/* Cómo trabajamos: plano de ciudad generado por CSS.
-   PROVISORIO: cuando llegue de diseño la imagen del plano SIN texto, se
-   reemplaza todo este bloque por:
-       .bg-mapa {
-           background-color: #7c7c7c;
-           background-image: linear-gradient(rgba(120,120,120,.45), rgba(120,120,120,.45)), url('bg-mapa.png');
-           background-size: cover;
-           background-position: center;
-       }
-   (el linear-gradient de arriba es el velo que mantiene legible el texto blanco) */
+/* Cómo trabajamos: plano de ciudad provisto por diseño (sin texto).
+   El degradado de arriba es un velo suave que mantiene legible el texto blanco
+   sin tapar el plano. */
 .bg-mapa {
     background-color: #7c7c7c;
     background-image:
-        /* avenidas diagonales */
-        repeating-linear-gradient(24deg, rgba(255,255,255,.07) 0 2px, transparent 2px 260px),
-        repeating-linear-gradient(-8deg, rgba(255,255,255,.05) 0 2px, transparent 2px 400px),
-        /* calles secundarias: trama fina en dos direcciones */
-        repeating-linear-gradient(114deg, rgba(255,255,255,.045) 0 1px, transparent 1px 46px),
-        repeating-linear-gradient(114deg, rgba(0,0,0,.05) 0 1px, transparent 1px 150px),
-        repeating-linear-gradient(204deg, rgba(255,255,255,.04) 0 1px, transparent 1px 38px),
-        repeating-linear-gradient(204deg, rgba(0,0,0,.045) 0 1px, transparent 1px 190px),
-        /* manchas de luz para que no se vea plano */
-        radial-gradient(ellipse at 18% 25%, rgba(255,255,255,.07) 0, transparent 55%),
-        radial-gradient(ellipse at 82% 75%, rgba(0,0,0,.11) 0, transparent 55%),
-        linear-gradient(160deg, #8a8a8a 0%, #6f6f6f 100%);
+        linear-gradient(rgba(90, 90, 90, 0.35), rgba(90, 90, 90, 0.35)),
+        url('bg-mapa.jpg');
+    background-size: cover;
+    background-position: center;
 }
 
 /* ---------------------------------------------------------
